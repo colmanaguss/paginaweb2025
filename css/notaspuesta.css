@@ -1,0 +1,161 @@
+.menu-container { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;           /* 🔻 Reducido el padding vertical */
+    background-color: #333;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;               /* 🔻 Menor altura total */
+    z-index: 1000;              /* Asegura que esté por encima */
+}
+
+
+.menu-boton {
+    display: none;
+}
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .menu-boton {
+        max-width: 60px;  /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+.menu {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 60px; /* 👈 Coincide con la altura del header */
+    right: 0;
+    background-color: #333;
+    padding: 5px 0;
+    width: 110px;               /* Más delgado aún */
+    height: calc(100% - 60px);  /* Ajustado también */
+    box-shadow: #333;
+    overflow-x: hidden;
+}
+
+
+.menu a {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-imagen {
+    max-width: 60px;  /* 👈 Tamaño más definido */
+    height: auto;
+    margin-right: 10px;
+}
+
+
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .menu-imagen {
+        max-width: 60px;  /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+.nombre_esc {
+    color: white;
+    font-size: 2.5vw;
+    padding: 20px;
+    margin: 0 auto; /* Esto centra en un contenedor con display:flex o block */
+}
+
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .nombre_esc {
+        font-size: 5vw; /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 160vh; 
+    background-color: #f4f4f4;
+    margin-top: 100px; 
+}
+
+/* Estilos para el contenido principal */
+.main-content {
+    text-align: center;
+    margin-top: -620px;
+    padding: 20px;
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Títulos principales */
+.main-content h1 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.main-content h2 {
+    font-size: 20px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+/* Estilos para la tabla */
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto; /* Centra la tabla */
+    font-size: 16px;
+    color: #333333;
+}
+
+/* Encabezado de la tabla */
+.students-table thead th {
+    background-color: #f32723;
+    color: #ffffff;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+/* Cuerpo de la tabla */
+.students-table tbody td {
+    padding: 8px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+/* Filas alternadas para mayor claridad */
+.students-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Resaltar una fila al pasar el mouse */
+.students-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 10px;
+    }
+
+    .students-table {
+        font-size: 14px;
+    }
+
+    .students-table thead th, 
+    .students-table tbody td {
+        padding: 5px;
+    }
+}

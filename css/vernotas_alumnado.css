@@ -1,0 +1,122 @@
+.menu-container { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;           /* 🔻 Reducido el padding vertical */
+    background-color: #333;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;               /* 🔻 Menor altura total */
+    z-index: 1000;              /* Asegura que esté por encima */
+}
+
+
+.menu-boton {
+    display: none;
+}
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .menu-boton {
+        max-width: 60px;  /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+.menu {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 60px; /* 👈 Coincide con la altura del header */
+    right: 0;
+    background-color: #333;
+    padding: 5px 0;
+    width: 110px;               /* Más delgado aún */
+    height: calc(100% - 60px);  /* Ajustado también */
+    box-shadow: #333;
+    overflow-x: hidden;
+}
+
+
+.menu a {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-imagen {
+    max-width: 60px;  /* 👈 Tamaño más definido */
+    height: auto;
+    margin-right: 10px;
+}
+
+
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .menu-imagen {
+        max-width: 60px;  /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+.nombre_esc {
+    color: white;
+    font-size: 2.5vw;
+    padding: 20px;
+    margin: 0 auto; /* Esto centra en un contenedor con display:flex o block */
+}
+
+
+@media (max-width: 768px) { /* Ajuste para pantallas pequeñas */
+    .nombre_esc {
+        font-size: 5vw; /* Aumenta el tamaño en dispositivos móviles */
+    }
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 160vh; 
+    background-color: #f4f4f4;
+    margin-top: 100px; 
+}
+
+
+.header {
+    grid-column: span 3; /* Hace que el encabezado ocupe las tres columnas */
+    text-align: center; /* Centra el texto */
+    margin-bottom: 20px; /* Espacio entre el encabezado y los botones */
+}
+
+.botonera-rectangulo {
+    display: grid; /* Cambia de flex a grid para un diseño en columnas */
+    grid-template-columns: repeat(3, 1fr); /* Crea 3 columnas de igual ancho */
+    gap: 20px; /* Espacio entre los botones */
+    margin: 20px auto;
+    padding: 50px;
+    background-color: #eaeaea;
+    border: 2px solid #ccc; 
+    border-radius: 10px;
+    
+}
+
+.botonera-rectangulo button {
+    padding: 15px 50px; /* Ajusta el tamaño del botón */
+    background-color: #f32723;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    width: 100%; /* Asegura que los botones ocupen todo el ancho de la celda */
+}
+
+.botonera-rectangulo button:hover {
+    background-color: #a82020;
+}
